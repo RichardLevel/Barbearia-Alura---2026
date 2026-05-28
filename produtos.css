@@ -1,0 +1,110 @@
+header {
+
+    background: linear-gradient(to top, rgb(163, 23, 23)20%,rgb(54, 2, 2) );
+    padding: 20px 0;
+
+}
+
+.Caixa{
+    position: relative;
+    width: 940px;
+    margin: 0 auto;
+}
+
+nav{
+    position: absolute;
+    top: 110px;
+    right: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 0 0 25px;
+}
+
+nav a {
+    text-transform: uppercase;
+    color: white;
+    font-weight: bold;
+    font-size: 23px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: rgb(197, 241, 247);;
+    olor:rgb(255, 253, 211);
+    text-decoration: overline underline;
+   
+}
+
+.Produtos {
+    width: 940px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+.Produtos li {
+    display: inline-block;
+    text-align: center;
+    width: 30%;
+    vertical-align: top;
+    margin: 0 1.5%;
+    padding:  30px 20px;
+    box-sizing: border-box;
+    border-color: rgb(88, 6, 6);
+    border-width: 4px;
+    border-style: solid;
+    border-radius: 10px;
+    border-end-end-radius: 20px;
+    border-end-start-radius: 20px;
+
+}   
+
+.Produtos li:hover {
+    border-color: rgb(197, 241, 247);;;
+
+}
+
+.Produtos li:active {
+    border-color: rgb(3, 96, 109);
+}
+
+.Produtos li:hover h2{
+    font-size: 33px;
+}
+
+.Produtos h2 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.Produto-descricao{
+    font-size: 18px;
+}
+
+.Produto-preco {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 5px auto;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 0px;
+
+    /* Imagem no topo, gradiente embaixo */
+    background: url('Img.produtos/bg.jpg'), 
+            linear-gradient(to top, rgb(163, 23, 23)20%,rgb(54, 2, 2) );
+
+    /* Mistura a imagem como textura sutil */
+    background-blend-mode: soft-light; 
+
+    background-size: cover; 
+    background-position: center;
+}
+
+.copyright {
+    color: white;
+    font-size: 12px;
+    margin: 20px 0 0;
+}
